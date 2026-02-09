@@ -1,0 +1,7 @@
+{
+  "name": "SurgeonsPath: Resident Study Guide",
+  "description": "A comprehensive study monitoring and performance tracking tool designed specifically for surgery residents to master ABSITE and Board exams with AI-powered flashcards and test simulations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
